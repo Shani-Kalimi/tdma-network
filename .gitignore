@@ -1,0 +1,11 @@
+# Raw measurement data (large, changes every run)
+data/
+
+# Python
+__pycache__/
+*.pyc
+
+# Editors and local files
+.idea/
+_sim_preview/
+Claude outputs/
